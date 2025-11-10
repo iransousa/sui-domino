@@ -1,0 +1,34 @@
+{
+  "network": "testnet",
+  "deployer": "0xe138e154591d9f15a4f304f2e4a2859392bc600ced81a010dfcaaed622b57729",
+  "packageId": "0xed1d257765b1bee2f834c5ed35a36ddf4d4f7b18eede72f99e2928cabbecaab0",
+  "transactionDigest": "AbLdhCdbDw1DBSchPVe8g2FoC88cYzbQNb44SmKxxvj",
+
+  "objects": {
+    "Publisher": "0x5f3dec12b100bf1017f6581d53418052d070caf9e3d033cc3f3bfde1898758fc",
+    "Display_AchievementNFT": "0x8bf5436f4fbbc151e1ee4a2e10d2dae317b0c508be7509b045ca71f80a2c47b7",
+    "AdminCap_GameRegistry": "0xac6253df78a304d13b64608f688a0ceb5888b0649f27d3a861327954077d9ea1",
+    "GameRegistry_Shared": "0xae6ddce8c22e78a7634d3c7465f0eb3d81d46b849c4b27c4d18887abab2a9fc5",
+    "UpgradeCap": "0xb208888875f76095a4546be1931b98bc91aba9e4f3b598c1f59ab259f54e24ce",
+    "MinterCap_AchievementNFT": "0xba02b9f0b61e5d1cb17c612791d42cf8173a8db7ba30a3cb463eab42159ba96a"
+  },
+
+  "modules": {
+    "game_registry": "0xed1d257765b1bee2f834c5ed35a36ddf4d4f7b18eede72f99e2928cabbecaab0::game_registry",
+    "game_room": "0xed1d257765b1bee2f834c5ed35a36ddf4d4f7b18eede72f99e2928cabbecaab0::game_room",
+    "achievement_nft": "0xed1d257765b1bee2f834c5ed35a36ddf4d4f7b18eede72f99e2928cabbecaab0::achievement_nft"
+  },
+
+  "explorer": {
+    "package": "https://testnet.suivision.xyz/package/0xed1d257765b1bee2f834c5ed35a36ddf4d4f7b18eede72f99e2928cabbecaab0",
+    "transaction": "https://testnet.suivision.xyz/txblock/AbLdhCdbDw1DBSchPVe8g2FoC88cYzbQNb44SmKxxvj"
+  },
+
+  "notes": {
+    "packageId": "ID do package publicado - use para chamar funções",
+    "GameRegistry_Shared": "Objeto compartilhado - usado para registrar jogos",
+    "MinterCap_AchievementNFT": "Capability para cunhar NFTs - transfira para o backend",
+    "AdminCap_GameRegistry": "Capability de admin - controla taxas do protocolo",
+    "Display_AchievementNFT": "Configuração de como NFTs aparecem em carteiras"
+  }
+}
